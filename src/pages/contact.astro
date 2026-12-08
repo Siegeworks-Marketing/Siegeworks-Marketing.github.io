@@ -1,32 +1,39 @@
-++---
+---
 import Layout from "../layouts/Layout.astro";
 import Container from "../components/shared/Container.astro";
 import BtnLink from "../components/shared/BtnLink.astro";
-
+import { SITE } from "../utils/site";
 ---
 
-<Layout title="Contact">
+<Layout
+  title="Contact | Siegeworks Marketing"
+  description="Start a project with Siegeworks Marketing: product launch, Amazon and ecommerce growth, and positioning for consumer product brands."
+>
   <main class="py-32">
     <Container>
       <div class="max-w-3xl">
         <h1 class="text-4xl font-bold text-heading-1 mb-6">
-          Ready to ignite your social presence?
+          Let's talk about your project
         </h1>
+        <p class="text-lg text-heading-2 mb-4">
+          Tell me what you're launching, selling, or trying to say more
+          clearly. A short note is plenty: what the product is, where it sells,
+          and your timing.
+        </p>
         <p class="text-lg text-heading-2 mb-8">
-          Tell us about your goals and we'll craft a focused plan to grow your
-          audience, engagement, and revenue. We're excited to learn about your
-          project and share how we can help.
+          Email
+          <a class="font-semibold text-primary underline" href={`mailto:${SITE.email}`}
+            >{SITE.email}</a
+          >
+          and I'll follow up by email.
         </p>
 
-        <div class="flex gap-4 items-center">
-          <BtnLink
-            href="mailto:hello@yourcompany.com"
-            text="Contact Us"
-            variant="primary"
-            className=""
-          />
-          <a class="text-heading-2" href="tel:+1234567890">Or call us: +1 (234) 567-890</a>
-        </div>
+        <BtnLink
+          href={`mailto:${SITE.email}?subject=Project%20inquiry`}
+          text="Email me"
+          variant="primary"
+          className="inline-flex"
+        />
       </div>
     </Container>
   </main>

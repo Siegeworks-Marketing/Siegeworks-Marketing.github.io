@@ -5,7 +5,7 @@ import BtnLink from "../components/shared/BtnLink.astro";
 
 const navItems = [
   { href: "/", text: "Home" },
-  { href: "/about", text: "About Us" },
+  { href: "/about", text: "About" },
   { href: "/contact", text: "Contact" },
 ];
 ---
@@ -16,11 +16,12 @@ const navItems = [
       <!-- logo -->
       <div class="min-w-max inline-flex relative">
         <a href="/" class="relative flex items-center gap-3">
-          <div class="relative overflow-hidden">
-            <img src="/images/Final%20Logo%20SWM.png" alt="Final Logo SWM" class="w-full h-full object-cover" />
+          <div class="relative overflow-hidden w-12 sm:w-auto shrink-0">
+            <img src="/images/siegeworks-logo.png" alt="Siegeworks Marketing logo" width="60" height="54" class="w-full h-full object-cover" />
           </div>
-          <div class="inline-flex text-lg font-semibold text-heading-1">
-            Siegeworks Marketing LLC
+          <div class="inline-flex text-base sm:text-lg font-semibold text-heading-1">
+            <span class="sm:hidden">Siegeworks</span>
+            <span class="hidden sm:inline">Siegeworks Marketing LLC</span>
           </div>
         </a>
       </div>
@@ -49,7 +50,7 @@ const navItems = [
           class="lg:min-w-max flex items-center sm:w-max w-full pb-6 lg:pb-0 border-b border-box-bg lg:border-0 px-6 lg:px-0"
         >
           <BtnLink
-            text="Get Started"
+            text="Start a project"
             href="/contact"
             className="flex justify-center w-full sm:w-max"
             variant="primary"

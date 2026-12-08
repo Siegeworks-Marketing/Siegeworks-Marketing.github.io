@@ -1,7 +1,11 @@
 ---
-import Button from "./Button.astro";
+import BtnLink from "./BtnLink.astro";
+
+export interface Props {
+  text?: string;
+}
+
+const { text = "Start a project" } = Astro.props;
 ---
 
-<Button variant={"primary"} className={"min-w-max text-white"}>
-  <span class="flex relative z-[5] text-center"> Get Started Today</span>
-</Button>
+<BtnLink href="/contact" text={text} variant="primary" className="inline-flex min-w-max" />
